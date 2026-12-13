@@ -1,0 +1,15 @@
+# 빌드 산출물
+.build/
+PixelPomo.app/
+PixelPomo.dmg
+
+# 재생성 가능한 프리뷰
+output/hidetail-sprites-preview.png
+
+# macOS
+.DS_Store
+
+.venv/
+.swiftpm/
+.env
+__pycache__/
