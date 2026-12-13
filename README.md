@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/pixelpomo.png" width="100%" alt="PixelPomo · 픽셀 고양이 모모와 함께 쓰는 Mac용 뽀모도로 타이머">
+  <img src="docs/pixelpomo.ko.png" width="100%" alt="PixelPomo · 픽셀 고양이 모모와 함께 쓰는 Mac용 뽀모도로 타이머">
 </p>
 
 <h2 align="center">내가 일하면 모모도 노트북을 펼쳐요.</h2>

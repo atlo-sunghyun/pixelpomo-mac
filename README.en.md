@@ -19,7 +19,7 @@
 
 ## Your first 25 minutes
 
-![Click to start, tuck Momo against the right edge, bring the cat back, then watch the timer switch to a break.](docs/demo.gif)
+![Click to start, tuck Momo against the right edge, bring the cat back, then watch the timer switch to a break.](docs/demo.en.gif)
 
 <sub>Momo and the menu bar timer were captured from the running app and placed on a sample desktop. The demo skips ahead. The task list and wallpaper are for illustration.</sub>
 
